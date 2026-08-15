@@ -1,3 +1,4 @@
+git add codemagic.yaml 
 name: multiedit_pro
 description: Editor completo de Foto, Vídeo e Voz — tudo em um só lugar.
 version: 1.0.0+1
